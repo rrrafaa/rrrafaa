@@ -11,6 +11,7 @@ import html
 import json
 import math
 import os
+import re
 from collections import Counter
 from pathlib import Path
 from urllib.error import HTTPError
@@ -30,6 +31,33 @@ BLUE = "#60A5FA"
 PALETTE = ["#A78BFA", "#60A5FA", "#818CF8", "#38BDF8", "#C084FC", "#64748B"]
 HEAT = {"NONE":"#202938", "FIRST_QUARTILE":"#3B2C63", "SECOND_QUARTILE":"#5A48A3",
         "THIRD_QUARTILE":"#7761D9", "FOURTH_QUARTILE":"#86B8FF"}
+# Light mode reuses the exact same queried data and chart geometry.
+LIGHT_COLORS = {
+    "#0D1117": "#FFFFFF",
+    "#131A28": "#F6F8FA",
+    "#30394D": "#D0D7DE",
+    "#E6EDF3": "#24292F",
+    "#A6B4C9": "#57606A",
+    "#A78BFA": "#6741C7",
+    "#60A5FA": "#0969DA",
+    "#818CF8": "#4F46BC",
+    "#38BDF8": "#087E8B",
+    "#C084FC": "#9752C9",
+    "#64748B": "#64748B",
+    "#202938": "#EBEDF0",
+    "#3B2C63": "#E1D9FC",
+    "#5A48A3": "#BBAAF3",
+    "#7761D9": "#8A72DE",
+    "#86B8FF": "#5036A8",
+    "#232E40": "#E6EAF1",
+    "#263043": "#DDE3EC"
+}
+
+
+def light_variant(svg):
+    return re.sub(r"#[0-9A-Fa-f]{6}\b", lambda m: LIGHT_COLORS.get(m.group(0).upper(), m.group(0)), svg)
+
+
 FONT = "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"
 
 
@@ -286,6 +314,8 @@ def write_assets(out, counts, repos, stars, prs, cal, today):
     blobs = {"languages.svg": language_svg(counts),
              "activity.svg": summary_svg(repos,cal["totalContributions"],prs,stars,today),
              "contributions.svg": contribution_svg(cal,today)}
+    blobs.update({name.replace(".svg", "-light.svg"): light_variant(svg)
+                  for name, svg in list(blobs.items())})
     # Build every SVG before overwriting any file, allowing failures to preserve the previous snapshot.
     import xml.etree.ElementTree as ET
     for svg in blobs.values():
@@ -307,13 +337,16 @@ def main():
             path=OUT/filename
             if not path.exists():
                 path.write_text(pending(title,"Awaiting first GitHub data refresh.",height),encoding="utf-8")
+            light_path = OUT / filename.replace(".svg", "-light.svg")
+            if not light_path.exists():
+                light_path.write_text(light_variant(path.read_text(encoding="utf-8")), encoding="utf-8")
         return
     token=os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     today=dt.datetime.now(dt.timezone.utc).date()
     repos,stars,counts=repositories_stats(token)
     prs,cal=contribution_stats(token,today)
     write_assets(OUT,counts,repos,stars,prs,cal,today)
-    print("Updated all three SVGs from GitHub records.")
+    print("Updated six light and dark SVGs from GitHub records.")
 
 
 if __name__=="__main__":

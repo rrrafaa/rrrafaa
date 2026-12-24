@@ -181,12 +181,12 @@ def language_svg(counts):
             elif anchor=="end": lx=max(lx,110)
             parts.append(text(lx,ly+4,label,11,MUTED,500,anchor))
         maximum=max(s for _,s in radar)
-        ratios=[s/maximum for _,s in radar]
+        ratios=[math.sqrt(s/maximum) for _,s in radar]
         parts.append(f'<polygon points="{points(ratios)}" fill="{PURPLE}" fill-opacity=".19" stroke="{PURPLE}" stroke-width="2"/>')
         for i,f in enumerate(ratios):
             x,y=point(i,f)
             parts.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.3" fill="{BLUE}"/>')
-        parts.append(text(182,270,"Radius relative to largest language share",10,MUTED,400,"middle"))
+        parts.append(text(182,270,"Radius: square root of relative language share",10,MUTED,400,"middle"))
     else:
         parts.append(text(182,136,radar[0][0],17,WHITE,650,"middle"))
         parts.append(text(182,188,f"{radar[0][1]:.1f}%",32,PURPLE,700,"middle"))

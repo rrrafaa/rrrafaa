@@ -12,51 +12,52 @@ I'm an Information Systems undergraduate at Universitas Brawijaya with interests
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rrrafaa/industrial-ppe-data-preparation"><img src="./assets/projects/industrial-ppe.webp" width="100%" alt="Illustration of industrial PPE detection"></a>
-      <h3>IndustrialPPE</h3>
-      <p>An end-to-end computer vision proof of concept for detecting people, hard hats, and safety vests, from data preparation to browser-based inference.</p>
-      <p><strong>71.74% held-out test mAP50</strong> · 374 images · 2,251 annotated objects</p>
-      <p><code>YOLO11</code> <code>PyTorch</code> <code>ONNX Runtime</code></p>
-      <p>
-        <a href="https://github.com/rrrafaa/industrial-ppe-data-preparation"><img src="https://img.shields.io/badge/Repository-151A2A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="IndustrialPPE repository"></a>
-        <a href="https://rrrafaa.github.io/industrial-ppe-data-preparation/"><img src="https://img.shields.io/badge/Live_Demo-4338CA?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="IndustrialPPE live demo"></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><img src="./assets/projects/icons/industrial-ppe.svg" width="52" height="52" alt="IndustrialPPE icon"></p>
+      <h3 align="center">IndustrialPPE</h3>
+      <p align="center">Browser-based industrial PPE detection.</p>
+      <p align="center"><strong>71.74% held-out test mAP50</strong></p>
+      <p align="center"><code>YOLO11</code> <code>PyTorch</code> <code>ONNX</code></p>
+      <p align="center"><a href="https://github.com/rrrafaa/industrial-ppe-data-preparation">Repository</a> · <a href="https://rrrafaa.github.io/industrial-ppe-data-preparation/">Live demo</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rrrafaa/Big_Data_Towers_in_Asia"><img src="./assets/projects/asean-cell-towers.webp" width="100%" alt="Illustration of telecommunications tower data analytics"></a>
-      <h3>ASEAN Cell Towers</h3>
-      <p>Large-scale geospatial data processing and machine learning for analyzing cellular tower infrastructure across Southeast Asia.</p>
-      <p><strong>3,857,065 cleaned records</strong> processed with a distributed analytics pipeline.</p>
-      <p><code>PySpark</code> <code>Hadoop HDFS</code> <code>Clustering</code></p>
-      <p>
-        <a href="https://github.com/rrrafaa/Big_Data_Towers_in_Asia"><img src="https://img.shields.io/badge/Repository-151A2A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ASEAN Cell Towers repository"></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><img src="./assets/projects/icons/asean-cell-towers.svg" width="52" height="52" alt="ASEAN Cell Towers icon"></p>
+      <h3 align="center">ASEAN Cell Towers</h3>
+      <p align="center">Large-scale geospatial telecom analytics.</p>
+      <p align="center"><strong>3,857,065 cleaned records</strong></p>
+      <p align="center"><code>PySpark</code> <code>HDFS</code> <code>ML</code></p>
+      <p align="center"><a href="https://github.com/rrrafaa/Big_Data_Towers_in_Asia">Repository</a></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/rrrafaa/Indonesia-Financial-Inclusion-Digital-Finance-Analytics"><img src="./assets/projects/financial-inclusion.webp" width="100%" alt="Illustration of digital finance and weighted data analytics"></a>
-      <h3>Indonesia Financial Inclusion</h3>
-      <p>Collaborative analysis of financial inclusion and digital finance adoption using the World Bank Global Findex 2025 Indonesia survey (2024).</p>
-      <p><strong>140/140 KPI cross-checks passed</strong> · 1,068 respondents</p>
-      <p><code>Python</code> <code>Pandas</code> <code>Weighted KPI</code></p>
-      <p>
-        <a href="https://github.com/rrrafaa/Indonesia-Financial-Inclusion-Digital-Finance-Analytics"><img src="https://img.shields.io/badge/Repository-151A2A?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Financial Inclusion repository"></a>
-      </p>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><img src="./assets/projects/icons/financial-inclusion.svg" width="52" height="52" alt="Indonesia Financial Inclusion icon"></p>
+      <h3 align="center">Indonesia Financial Inclusion</h3>
+      <p align="center">Weighted analysis of financial inclusion.</p>
+      <p align="center"><strong>140/140 KPI cross-checks passed</strong></p>
+      <p align="center"><code>Python</code> <code>Pandas</code> <code>Weighted KPI</code></p>
+      <p align="center"><a href="https://github.com/rrrafaa/Indonesia-Financial-Inclusion-Digital-Finance-Analytics">Repository</a></p>
     </td>
-    <td width="50%" valign="top">
-      <img src="./assets/projects/pharmalens-ai.webp" width="100%" alt="Illustration of pharmacy business intelligence">
-      <h3>PharmaLens AI</h3>
-      <p>Independent project developing an AI-powered business intelligence and reporting agent for pharmaceutical sales and inventory data.</p>
-      <p><strong>In development</strong> · dataset audit and profiling completed</p>
-      <p><code>Python</code> <code>Business Intelligence</code> <code>Agentic AI</code></p>
-      <p><img src="https://img.shields.io/badge/In_Development-312A58?style=for-the-badge&amp;logoColor=white" alt="In development — repository not yet public"></p>
+    <td width="50%" align="center" valign="top">
+      <p align="center"><img src="./assets/projects/icons/indomeme.svg" width="52" height="52" alt="INDOMEME icon"></p>
+      <h3 align="center">INDOMEME</h3>
+      <p align="center">Collaborative multimodal meme moderation.</p>
+      <p align="center"><strong>81.25% test macro-F1</strong><br><sub>Inappropriateness, single-task fusion (1 seed)</sub></p>
+      <p align="center"><code>IndoBERTweet</code> <code>ViT</code> <code>Multimodal AI</code></p>
+      <p align="center"><a href="https://github.com/josephp77-CyS/indomeme-kelompok-7">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="100%" align="center" valign="top">
+      <p align="center"><img src="./assets/projects/icons/pharmalens-ai.svg" width="52" height="52" alt="PharmaLens AI icon"></p>
+      <h3 align="center">PharmaLens AI</h3>
+      <p align="center">AI-powered pharmaceutical BI and reporting.</p>
+      <p align="center"><strong>In development</strong></p>
+      <p align="center"><code>Python</code> <code>BI</code> <code>Agentic AI</code></p>
+      <p align="center"><sub>Private repository · not yet public</sub></p>
     </td>
   </tr>
 </table>
-
-<p align="center"><sub>Project visuals are original conceptual illustrations, not application screenshots or evaluated model outputs.</sub></p>
 
 <details>
   <summary><strong>Other project</strong></summary>
@@ -140,4 +141,4 @@ I'm an Information Systems undergraduate at Universitas Brawijaya with interests
   <a href="https://github.com/rrrafaa"><img src="./assets/stats/contributions.svg" width="100%" alt="GitHub weekly contribution activity and 365-day contribution calendar"></a>
 </p>
 
-<p align="center"><sub>Charts refresh daily from GitHub records. Language shares reflect source bytes, not proficiency; activity reflects the last 365 days.</sub></p>
+<p align="center"><sub>Data queried directly from GitHub REST and GraphQL APIs via a daily <a href="https://github.com/rrrafaa/rrrafaa/actions">GitHub Actions</a> workflow. Language shares reflect public owned-repository source bytes, not proficiency; contribution activity covers the last 365 days.</sub></p>
